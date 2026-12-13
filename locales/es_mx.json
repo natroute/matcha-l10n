@@ -1434,6 +1434,8 @@
   "adv.kleispack.place_nest.desc": "La mayoría de las aves aman tener un nido cerca. Pero las madres suelen volverse algo defensivas",
   "item.minecraft.smithing_template.armor_trim.additions_slot_description": "Coloca una plantilla de color de ornamento",
   "item.minecraft.smithing_template.armor_trim.ingredients": "Plantillas de color de ornamento",
+  "adv.kleispack.altar": "Ritos funerarios",
+  "adv.kleispack.altar.desc": "Conmemora tu pasado en un cenotafio",
   "adv.kleispack.with_songs.find_ruin": "Elegía",
   "adv.kleispack.with_songs.find_ruin.desc": "Lo que solíamos ser...",
   "adv.kleispack.with_songs.kill_gaurdian": "Estrofa I",
